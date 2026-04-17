@@ -85,7 +85,7 @@ namespace UprProgArrays_17._04._2026
         }
         static double Average(int[] array)
         {
-            return Sum(array) / array.Length;
+            return (double)Sum(array) / array.Length;
         }
         static int CountBiggerThenAverage(int[] array)
         {
